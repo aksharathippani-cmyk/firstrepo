@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spread Operator</title>
+</head>
+<body>
+
+<h2>JavaScript Spread Operator</h2>
+
+<script>
+
+// Cloning an Array
+let arr1 = [10, 20, 30, 40];
+
+let arr2 = [...arr1];
+
+document.write("<h3>Cloning Array</h3>");
+document.write("Original Array: " + arr1 + "<br>");
+document.write("Cloned Array: " + arr2 + "<br>");
+
+// Merging Arrays
+let a = [1, 2, 3];
+let b = [4, 5, 6];
+
+let mergedArray = [...a, ...b];
+
+document.write("<h3>Merging Arrays</h3>");
+document.write("Merged Array: " + mergedArray + "<br>");
+
+// Cloning an Object
+let obj1 = {
+    name: "Rahul",
+    age: 20
+};
+
+let obj2 = {...obj1};
+
+document.write("<h3>Cloning Object</h3>");
+document.write("Original Object: " +
+    JSON.stringify(obj1) + "<br>");
+
+document.write("Cloned Object: " +
+    JSON.stringify(obj2) + "<br>");
+
+// Merging Objects
+let student = {
+    name: "Ravi",
+    age: 21
+};
+
+let marks = {
+    maths: 90,
+    science: 85
+};
+
+let mergedObject = {...student, ...marks};
+
+document.write("<h3>Merging Objects</h3>");
+document.write("Merged Object: " +
+    JSON.stringify(mergedObject));
+
+</script>
+
+</body>
+</html>
